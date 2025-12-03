@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+  <title>首页</title>
+  <link rel="stylesheet" href="css/xiaowu1.css">
+  <style>
+    /* 首页专用样式 */
+    .home_header {
+      background: #fff;
+      padding: 8px 12px;
+      display: flex;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .scan_icon {
+      font-size: 20px;
+      margin-right: 10px;
+      color: #ff5000;
+      border: 2px solid #ff5000;
+      border-radius: 4px;
+      width: 24px;
+      height: 24px;
+      text-align: center;
+      line-height: 20px;
+    }
+
+    .search_bar {
+      flex: 1;
+      border: 2px solid #ff5000;
+      border-radius: 18px;
+      height: 34px;
+      display: flex;
+      align-items: center;
+      padding: 0 4px 0 12px;
+      background: #fff;
+      position: relative;
+    }
+
+    .search_tag {
+      background: #e3f0ff;
+      color: #006efd;
+      font-size: 10px;
+      padding: 1px 4px;
+      border-radius: 4px;
+      margin-left: 5px;
+    }
+
+    .search_btn {
+      background: #ff5000;
+      color: #fff;
+      border-radius: 14px;
+      padding: 5px 14px;
+      font-size: 13px;
+      font-weight: bold;
+      border: none;
+      margin-left: auto;
+    }
+
+    .nav_strip {
+      display: flex;
+      overflow-x: auto;
+      padding: 10px;
+      background: #fff;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .nav_strip span {
+      margin-right: 18px;
+      white-space: nowrap;
+    }
+
+    .nav_strip span.active {
+      font-size: 16px;
+      font-weight: bold;
+      position: relative;
+    }
+
+    .nav_strip span.active::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: #ff5000;
+      border-radius: 2px;
+    }
+
+    .grid_menu {
+      display: flex;
+      flex-wrap: wrap;
+      background: #fff;
+      padding: 10px 0;
+      margin-bottom: 10px;
+    }
+
+    .grid_item {
+      width: 20%;
+      text-align: center;
+      margin-bottom: 10px;
+      font-size: 11px;
+      color: #666;
+    }
+
+    .grid_img {
+      width: 40px;
+      height: 40px;
+      margin: 0 auto 5px;
+    }
+
+    .super_sale {
+      background: #ff0036;
+      color: #fff;
+      padding: 8px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .waterfall {
+      display: flex;
+      padding: 10px;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .col {
+      width: 48%;
+    }
+
+    .product_card {
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    .product_img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .p_info {
+      padding: 8px;
+    }
+
+    .p_price {
+      color: #ff5000;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .p_price span {
+      font-size: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="home_header">
+    <div class="scan_icon">📸</div>
+    <div class="search_bar">
+      <span style="font-size:13px; color:#333;">秋冬衣服</span>
+      <span class="search_tag">降温</span>
+      <button class="search_btn">搜索</button>
+    </div>
+  </div>
+
+  <div class="nav_strip">
+    <span>关注</span>
+    <span class="active">推荐</span>
+    <span>闪购</span>
+    <span>国补</span>
+    <span>折上折</span>
+    <span>飞猪</span>
+    <span>穿搭</span>
+  </div>
+
+  <div class="grid_menu" id="xiaowu_icons">
+  </div>
+
+  <div class="super_sale">
+    <span>📢 超级立减 | 降温加补低至8.3折</span>
+    <span style="background:#fff; color:#ff0036; padding:2px 5px; border-radius:4px; font-size:12px;">¥60 立即领取</span>
+  </div>
+
+  <div class="waterfall">
+    <div class="col">
+      <div class="product_card" onclick="window.location.href='2_detail.html'">
+        <img src="images/p1.jpg" class="product_img">
+        <div class="p_info">
+          <div style="font-size:13px; margin-bottom:5px;">天猫 【自营】 寿屋手办</div>
+          <div style="color:#ff5000; font-size:10px;">超级立减10%</div>
+          <div class="p_price"><span>¥</span>1,360</div>
+        </div>
+      </div>
+      <div class="product_card">
+        <img src="images/p3.jpg" class="product_img">
+        <div class="p_info">
+          <div style="font-size:13px;">WASSUP GLORY黑色中长</div>
+          <div class="p_price"><span>¥</span>359</div>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="product_card">
+        <img src="images/p2.jpg" class="product_img">
+        <div class="p_info">
+          <div style="font-size:13px;">JEEP吉普冲锋衣男三合一</div>
+          <div style="color:#999; font-size:10px;">🔥 本季热度+22%</div>
+          <div class="p_price"><span>¥</span>148.2</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer id="xiaowu_footer">
+    <div class="xiaowu_tab_item active">
+      <div class="icon">🏠</div><span>首页</span>
+    </div>
+    <div class="xiaowu_tab_item">
+      <div class="icon">📺</div><span>视频</span>
+    </div>
+    <div class="xiaowu_tab_item" onclick="window.location.href='5_message.html'">
+      <div class="icon">💬</div><span>消息</span>
+      <div class="xiaowu_badge_num">18</div>
+    </div>
+    <div class="xiaowu_tab_item" onclick="window.location.href='3_cart.html'">
+      <div class="icon">🛒</div><span>购物车</span>
+    </div>
+    <div class="xiaowu_tab_item" onclick="window.location.href='4_profile.html'">
+      <div class="icon">😊</div><span>我的淘宝</span>
+    </div>
+  </footer>
+
+  <script src="js/xiaowu.js"></script>
+  <script>
+    // 渲染截图里的图标
+    const icons = ["百亿补贴", "淘宝秒杀", "淘宝直播", "淘工厂", "菜鸟驿站", "红包签到", "芭芭农场", "领淘金币", "飞猪旅行", "斗地主"];
+    const grid = document.getElementById('xiaowu_icons');
+    let html = '';
+    icons.forEach((t, i) => {
+      html += `<div class="grid_item"><div class="grid_img" style="background:hsl(${i * 30},80%,60%); border-radius:10px;"></div>${t}</div>`
+    });
+    grid.innerHTML = html;
+  </script>
+</body>
+
+</html>

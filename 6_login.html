@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+  <title>账户登录</title>
+  <link rel="stylesheet" href="css/xiaowu.css">
+</head>
+
+<body style="background:#fff;">
+
+  <div class="xiaowu_login_nav">
+    <span onclick="window.location.href='1_index.html'">关闭</span>
+    <span onclick="alert('联系客服')">帮助</span>
+  </div>
+
+  <div class="xiaowu_login_container">
+    <div class="xiaowu_login_logo">
+      <div class="logo_icon">淘</div>
+    </div>
+
+    <div class="xiaowu_login_form">
+      <div class="input_group">
+        <input type="text" id="username" placeholder="请输入会员名/邮箱/手机号">
+      </div>
+      <div class="input_group">
+        <input type="password" id="password" placeholder="请输入登录密码">
+      </div>
+
+      <div class="xiaowu_login_links">
+        <span>短信验证码登录</span>
+        <span>免费注册</span>
+      </div>
+
+      <button class="xiaowu_btn_login" onclick="xiaowu_doLogin()">登录</button>
+
+      <button class="xiaowu_btn_register">一键注册</button>
+    </div>
+
+    <div class="xiaowu_login_footer">
+      <div class="terms">
+        登录即代表您同意 <span>《淘宝用户协议》</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/xiaowu.js"></script>
+</body>
+
+</html>

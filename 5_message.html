@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+  <title>消息</title>
+  <link rel="stylesheet" href="css/xiaowu1.css">
+  <style>
+    .msg_header {
+      padding: 15px;
+      background: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 18px;
+      font-weight: bold;
+      position: sticky;
+      top: 0;
+      z-index: 99;
+    }
+
+    .msg_icons span {
+      font-size: 20px;
+      margin-left: 15px;
+    }
+
+    .top_cards {
+      display: flex;
+      padding: 0 10px 15px;
+      background: #fff;
+      gap: 10px;
+    }
+
+    .t_card {
+      flex: 1;
+      background: #f9f9f9;
+      padding: 15px 10px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 13px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .t_icon {
+      font-size: 24px;
+      margin-bottom: 5px;
+    }
+
+    .msg_group_title {
+      padding: 15px 15px 5px;
+      font-weight: bold;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .msg_item {
+      display: flex;
+      padding: 15px;
+      background: #fff;
+      border-bottom: 1px solid #f9f9f9;
+    }
+
+    .msg_avatar {
+      width: 45px;
+      height: 45px;
+      border-radius: 8px;
+      margin-right: 12px;
+      border: 1px solid #eee;
+    }
+
+    .msg_content {
+      flex: 1;
+    }
+
+    .m_top {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 5px;
+    }
+
+    .m_name {
+      font-size: 16px;
+      color: #333;
+    }
+
+    .m_time {
+      font-size: 11px;
+      color: #ccc;
+    }
+
+    .m_desc {
+      font-size: 13px;
+      color: #999;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      width: 250px;
+    }
+
+    .red_dot {
+      background: #ff5000;
+      color: white;
+      font-size: 10px;
+      padding: 0 5px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="msg_header">
+    <div>消息(18)</div>
+    <div class="msg_icons">
+      <span>🔍</span><span>📅</span><span>+</span>
+    </div>
+  </div>
+
+  <div class="top_cards">
+    <div class="t_card">
+      <div class="t_icon" style="color:#5dadec">🚚</div>物流
+    </div>
+    <div class="t_card">
+      <div class="t_icon" style="color:#ff8e46">↩</div>售后
+    </div>
+    <div class="t_card">
+      <div class="t_icon" style="color:#ffc300">🔔</div>提醒
+    </div>
+  </div>
+
+  <div class="msg_item">
+    <img src="images/icon1.png" class="msg_avatar" style="background:#ff0036">
+    <div class="msg_content">
+      <div class="m_top"><span class="m_name">双12试用盛典</span><span class="m_time"></span></div>
+      <div class="m_desc">为你推荐【天猫U先】晨光大容...</div>
+    </div>
+    <span style="color:#ccc">×</span>
+  </div>
+
+  <div class="msg_item">
+    <img src="images/icon1.png" class="msg_avatar" style="background:#ff0036">
+    <div class="msg_content">
+      <div class="m_top"><span class="m_name">寒克凌旗舰店</span><span class="m_time">25/11/25</span></div>
+      <div class="m_desc">[动画表情]</div>
+    </div>
+  </div>
+
+  <div class="msg_group_title">两周前的消息</div>
+
+  <div class="msg_item">
+    <img src="images/icon1.png" class="msg_avatar">
+    <div class="msg_content">
+      <div class="m_top"><span class="m_name">星汇国际游戏海外专营店</span><span class="m_time">25/10/14</span></div>
+      <div class="m_desc">==...</div>
+    </div>
+    <div class="red_dot">1</div>
+  </div>
+
+  <footer id="xiaowu_footer">
+    <div class="xiaowu_tab_item" onclick="window.location.href='1_index.html'">
+      <div class="icon">🏠</div><span>首页</span>
+    </div>
+    <div class="xiaowu_tab_item">
+      <div class="icon">📺</div><span>视频</span>
+    </div>
+    <div class="xiaowu_tab_item active">
+      <div class="icon">💬</div><span>消息</span>
+      <div class="xiaowu_badge_num">18</div>
+    </div>
+    <div class="xiaowu_tab_item" onclick="window.location.href='3_cart.html'">
+      <div class="icon">🛒</div><span>购物车</span>
+    </div>
+    <div class="xiaowu_tab_item" onclick="window.location.href='4_profile.html'">
+      <div class="icon">😊</div><span>我的淘宝</span>
+    </div>
+  </footer>
+</body>
+
+</html>

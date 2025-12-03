@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+  <title>我的淘宝</title>
+  <link rel="stylesheet" href="css/xiaowu1.css">
+  <style>
+    .pf_header {
+      background: #ffece5;
+      padding: 40px 15px 15px;
+      display: flex;
+      align-items: center;
+    }
+
+    .avatar {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      border: 2px solid #fff;
+      margin-right: 10px;
+      object-fit: cover;
+    }
+
+    .u_info h2 {
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    .u_tag {
+      background: #ddd;
+      color: #555;
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+
+    .top_icons {
+      margin-left: auto;
+      font-size: 20px;
+      color: #333;
+      display: flex;
+      gap: 15px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      margin: 10px;
+      padding: 15px;
+    }
+
+    .order_row {
+      display: flex;
+      justify-content: space-between;
+      text-align: center;
+      font-size: 12px;
+      color: #666;
+      margin-top: 15px;
+    }
+
+    .order_row div span {
+      font-size: 24px;
+      display: block;
+      margin-bottom: 5px;
+      color: #333;
+    }
+
+    .mid_data {
+      display: flex;
+      justify-content: space-around;
+      text-align: center;
+      font-size: 12px;
+      color: #666;
+      padding: 10px 0;
+    }
+
+    .mid_data strong {
+      font-size: 16px;
+      color: #333;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .grid_app {
+      display: flex;
+      flex-wrap: wrap;
+      text-align: center;
+      font-size: 11px;
+      color: #666;
+    }
+
+    .app_item {
+      width: 20%;
+      margin-bottom: 15px;
+    }
+
+    .app_icon {
+      width: 30px;
+      height: 30px;
+      margin: 0 auto 5px;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="pf_header">
+    <img src="images/avatar.jpg" class="avatar">
+    <div class="u_info">
+      <h2>填写您的昵称</h2>
+      <div class="u_tag">白银会员</div>
+    </div>
+    <div class="top_icons">
+      <span>⚙</span><span>💬</span>
+    </div>
+  </div>
+
+  <div
+    style="background:#fff; margin:0 10px; padding:10px; border-radius:10px; display:flex; justify-content:space-between; font-size:12px;">
+    <span>累计省钱 <strong>79</strong> 元 ></span>
+    <span style="color:#ff5000">会员权益待领取 ></span>
+  </div>
+
+  <div class="card">
+    <div style="font-weight:bold; display:flex; justify-content:space-between;">
+      我的订单 <span style="color:#999; font-weight:normal; font-size:12px;">全部 ></span>
+    </div>
+    <div class="order_row">
+      <div><span>💳</span>待付款</div>
+      <div><span>📦</span>待发货</div>
+      <div><span>🚚</span>待收货</div>
+      <div><span>💬</span>待评价</div>
+      <div><span>💰</span>退款/售后</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="mid_data">
+      <div><strong>0</strong>收藏</div>
+      <div><strong>2</strong>关注店铺</div>
+      <div><strong>4</strong>足迹</div>
+      <div><strong>0</strong>红包</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="grid_app">
+      <div class="app_item">
+        <div class="app_icon" style="background:#81d8cf"></div>芭芭农场
+      </div>
+      <div class="app_item">
+        <div class="app_icon" style="background:#ffc300"></div>领淘金币
+      </div>
+      <div class="app_item">
+        <div class="app_icon" style="background:#ff5858"></div>红包签到
+      </div>
+      <div class="app_item">
+        <div class="app_icon" style="background:#4b9bff"></div>斗地主
+      </div>
+      <div class="app_item">
+        <div class="app_icon" style="background:#e0e0e0"></div>更多
+      </div>
+    </div>
+  </div>
+
+  <footer id="xiaowu_footer">
+    <div class="xiaowu_tab_item" onclick="window.location.href='1_index.html'">
+      <div class="icon">🏠</div><span>首页</span>
+    </div>
+    <div class="xiaowu_tab_item">
+      <div class="icon">📺</div><span>视频</span>
+    </div>
+    <div class="xiaowu_tab_item" onclick="window.location.href='5_message.html'">
+      <div class="icon">💬</div><span>消息</span>
+      <div class="xiaowu_badge_num">18</div>
+    </div>
+    <div class="xiaowu_tab_item" onclick="window.location.href='3_cart.html'">
+      <div class="icon">🛒</div><span>购物车</span>
+    </div>
+    <div class="xiaowu_tab_item active">
+      <div class="icon">😊</div><span>我的淘宝</span>
+    </div>
+  </footer>
+</body>
+
+</html>

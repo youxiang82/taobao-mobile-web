@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+  <title>购物车</title>
+  <link rel="stylesheet" href="css/xiaowu1.css">
+  <style>
+    .cart_header {
+      background: #fff;
+      padding: 10px 15px;
+      position: sticky;
+      top: 0;
+      z-index: 99;
+      display: flex;
+      align-items: center;
+    }
+
+    .c_title {
+      font-size: 20px;
+      font-weight: bold;
+      margin-right: 15px;
+    }
+
+    .c_search {
+      flex: 1;
+      background: #f4f4f4;
+      border-radius: 15px;
+      padding: 5px 10px;
+      font-size: 12px;
+      color: #999;
+    }
+
+    .filter_bar {
+      display: flex;
+      padding: 10px 15px;
+      background: #fff;
+      gap: 10px;
+      font-size: 13px;
+      border-bottom: 1px solid #f4f4f4;
+    }
+
+    .f_tag {
+      background: #fff;
+      border: 1px solid #eee;
+      padding: 2px 8px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+    }
+
+    .f_tag.yellow {
+      color: #ff9000;
+      font-weight: bold;
+    }
+
+    .store_group {
+      background: #fff;
+      border-radius: 12px;
+      margin: 10px;
+      padding: 15px 10px;
+    }
+
+    .store_title {
+      display: flex;
+      align-items: center;
+      font-weight: bold;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .tm_icon {
+      color: #ff0036;
+      margin-right: 5px;
+      font-size: 12px;
+    }
+
+    .c_item {
+      display: flex;
+      margin-bottom: 20px;
+    }
+
+    .radio_circle {
+      width: 20px;
+      height: 20px;
+      border: 1px solid #ccc;
+      border-radius: 50%;
+      margin-right: 10px;
+      margin-top: 30px;
+    }
+
+    .c_img {
+      width: 90px;
+      height: 90px;
+      border-radius: 8px;
+      margin-right: 10px;
+      background: #eee;
+      object-fit: cover;
+    }
+
+    .c_info {
+      flex: 1;
+    }
+
+    .cart_footer {
+      position: fixed;
+      bottom: 55px;
+      width: 100%;
+      height: 50px;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      padding: 0 15px;
+      border-top: 1px solid #eee;
+      justify-content: space-between;
+    }
+
+    .submit_btn {
+      background: #ff5000;
+      color: white;
+      padding: 8px 25px;
+      border-radius: 20px;
+      font-size: 15px;
+      font-weight: bold;
+      border: none;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="cart_header">
+    <div class="c_title">购物车(32)</div>
+    <div class="c_search">🔍 搜索购物车商品</div>
+    <div style="margin-left:10px; font-size:14px;">管理</div>
+  </div>
+  <div class="filter_bar">
+    <div class="f_tag yellow">⬇ 降价</div>
+    <div class="f_tag yellow">📂 分组</div>
+    <div class="f_tag yellow">📅 常购</div>
+  </div>
+
+  <div class="store_group">
+    <div class="store_title">
+      <div class="radio_circle" style="width:16px; height:16px; margin:0 10px 0 0;"></div>
+      <span class="tm_icon">天猫</span> mg本味专卖店 >
+    </div>
+    <div class="c_item">
+      <div class="radio_circle"></div>
+      <img src="images/p1.jpg" class="c_img">
+      <div class="c_info">
+        <div style="font-size:13px; margin-bottom:5px;">晨光大容量透明网纱笔袋</div>
+        <div style="background:#f9f9f9; color:#999; font-size:11px; padding:2px; display:inline-block;">款式缺货</div>
+        <div style="margin-top:10px; color:#ff5000; font-size:14px; font-weight:bold;">请重选</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="store_group">
+    <div class="store_title">
+      <div class="radio_circle" style="width:16px; height:16px; margin:0 10px 0 0;"></div>
+      <span class="tm_icon">天猫</span> 纺布者服饰旗舰店 >
+    </div>
+    <div class="c_item">
+      <div class="radio_circle"></div>
+      <img src="images/p2.jpg" class="c_img">
+      <div class="c_info">
+        <div style="font-size:13px;">纺布者潮牌秋季加肥夹克</div>
+        <div style="background:#f9f9f9; color:#999; font-size:11px; margin:5px 0;">JK1312绿色; 3XL</div>
+        <div style="display:flex; justify-content:space-between;">
+          <span style="color:#ff5000; font-weight:bold;">¥259</span>
+          <span>x1</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cart_footer">
+    <div style="display:flex; align-items:center; font-size:12px; color:#666;">
+      <div class="radio_circle" style="margin:0 5px 0 0;"></div> 全选
+    </div>
+    <div style="display:flex; align-items:center;">
+      <span style="margin-right:10px;">合计: <span style="color:#ff5000">¥0</span></span>
+      <button class="submit_btn">结算</button>
+    </div>
+  </div>
+
+  <footer id="xiaowu_footer">
+    <div class="xiaowu_tab_item" onclick="window.location.href='1_index.html'">
+      <div class="icon">🏠</div><span>首页</span>
+    </div>
+    <div class="xiaowu_tab_item">
+      <div class="icon">📺</div><span>视频</span>
+    </div>
+    <div class="xiaowu_tab_item" onclick="window.location.href='5_message.html'">
+      <div class="icon">💬</div><span>消息</span>
+      <div class="xiaowu_badge_num">18</div>
+    </div>
+    <div class="xiaowu_tab_item active">
+      <div class="icon">🛒</div><span>购物车</span>
+    </div>
+    <div class="xiaowu_tab_item" onclick="window.location.href='4_profile.html'">
+      <div class="icon">😊</div><span>我的淘宝</span>
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,973 @@
+:root {
+  --taobao-orange: #ff5000;
+
+  --bg-gray: #f4f4f4;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-gray);
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  padding-bottom: 60px;
+
+}
+
+
+#xiaowu_header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  background: linear-gradient(to right, #ff9000, #ff5000);
+
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  z-index: 999;
+  transition: background 0.3s;
+}
+
+.xiaowu_logo {
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+.xiaowu_search_box {
+  flex: 1;
+  background: #fff;
+  border-radius: 20px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+}
+
+.xiaowu_search_box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  margin-left: 5px;
+  font-size: 12px;
+}
+
+.xiaowu_search_btn {
+  background: var(--taobao-orange);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 2px 10px;
+  font-size: 12px;
+}
+
+
+#xiaowu_main {
+  margin-top: 50px;
+
+}
+
+.xiaowu_banner img {
+  width: 100%;
+  display: block;
+}
+
+
+.xiaowu_nav_grid {
+  display: flex;
+  flex-wrap: wrap;
+  background: #fff;
+  padding: 10px 0;
+  margin-bottom: 10px;
+}
+
+.xiaowu_nav_item {
+  width: 20%;
+
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.xiaowu_nav_img {
+  width: 40px;
+  height: 40px;
+  background: #eee;
+  /* 占位色 */
+  border-radius: 50%;
+  margin: 0 auto 5px;
+}
+
+.xiaowu_nav_text {
+  font-size: 11px;
+  color: #333;
+}
+
+/* 倒计时栏 */
+.xiaowu_news_box {
+  background: #fff;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.xiaowu_news_tag {
+  color: var(--taobao-orange);
+  font-weight: bold;
+  margin-right: 10px;
+  font-style: italic;
+}
+
+
+.xiaowu_goods_list {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 5px;
+  justify-content: space-between;
+}
+
+.xiaowu_goods_card {
+  width: 49%;
+
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+}
+
+.xiaowu_goods_img {
+  width: 100%;
+  height: 150px;
+  background: #ddd;
+  object-fit: cover;
+}
+
+.xiaowu_goods_title {
+  font-size: 13px;
+  padding: 5px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.xiaowu_goods_price {
+  color: var(--taobao-orange);
+  font-size: 16px;
+  padding-left: 5px;
+  font-weight: bold;
+}
+
+
+#xiaowu_footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 55px;
+  background: #fff;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 10px;
+}
+
+.xiaowu_tab_item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #999;
+}
+
+.xiaowu_tab_item.active {
+  color: var(--taobao-orange);
+}
+
+
+
+
+.xiaowu_detail_body {
+  background: #f4f4f4;
+  padding-bottom: 60px;
+}
+
+
+.xiaowu_detail_header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 44px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+  z-index: 100;
+
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid #eee;
+}
+
+.xiaowu_detail_tabs span {
+  margin: 0 10px;
+  font-size: 14px;
+  position: relative;
+}
+
+.xiaowu_detail_tabs span.active {
+  color: #ff5000;
+  font-weight: bold;
+}
+
+.xiaowu_detail_tabs span.active::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #ff5000;
+}
+
+
+.xiaowu_detail_img_box img {
+  width: 100%;
+  height: 375px;
+
+  object-fit: cover;
+}
+
+
+.xiaowu_info_card,
+.xiaowu_cell_card {
+  background: #fff;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 0 0 12px 12px;
+}
+
+.xiaowu_cell_card {
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+
+.xiaowu_price_row {
+  color: #ff5000;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.xiaowu_price_row .currency {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.xiaowu_price_row .price {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.xiaowu_price_row .tag {
+  background: #ff5000;
+  color: #fff;
+  font-size: 10px;
+  padding: 2px 4px;
+  border-radius: 4px;
+  margin-left: 5px;
+  margin-bottom: 5px;
+}
+
+.xiaowu_title_row {
+  font-size: 15px;
+  font-weight: bold;
+  color: #333;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.xiaowu_meta_row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #999;
+}
+
+
+.xiaowu_detail_footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  box-shadow: 0 -1px 5px rgba(0, 0, 0, 0.05);
+}
+
+.xiaowu_icons_group {
+  flex: 1;
+  display: flex;
+  justify-content: space-around;
+}
+
+.xiaowu_footer_icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 10px;
+  color: #666;
+}
+
+.xiaowu_footer_icon i {
+  font-style: normal;
+  font-size: 18px;
+  margin-bottom: 2px;
+}
+
+.xiaowu_btns_group {
+  flex: 1.5;
+  display: flex;
+}
+
+.xiaowu_btn_cart,
+.xiaowu_btn_buy {
+  flex: 1;
+  border: none;
+  color: white;
+  font-size: 13px;
+  height: 36px;
+  line-height: 36px;
+}
+
+.xiaowu_btn_cart {
+  background: linear-gradient(to right, #ffc500, #ff9402);
+  border-radius: 20px 0 0 20px;
+
+}
+
+.xiaowu_btn_buy {
+  background: linear-gradient(to right, #ff7a00, #ff5000);
+  border-radius: 0 20px 20px 0;
+
+}
+
+
+.xiaowu_toast {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  display: none;
+  /* 默认隐藏 */
+  z-index: 9999;
+}
+
+/* ================= 
+   购物车页面样式 
+   ================= */
+
+.xiaowu_cart_header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 44px;
+  background: linear-gradient(to right, #ff9000, #ff5000);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px;
+  font-size: 16px;
+  z-index: 100;
+}
+
+.xiaowu_cart_main {
+  margin-top: 50px;
+  margin-bottom: 110px;
+  /* 防止被底部遮挡 */
+  padding: 10px;
+}
+
+.xiaowu_cart_item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px 10px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+
+/* 自定义圆形复选框 */
+.xiaowu_checkbox {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  margin-right: 10px;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.xiaowu_checkbox.checked {
+  background: #ff5000;
+  border-color: #ff5000;
+}
+
+.xiaowu_checkbox.checked::after {
+  content: '✔';
+  color: white;
+  font-size: 12px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.xiaowu_item_img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  margin-right: 10px;
+  background: #eee;
+  object-fit: cover;
+}
+
+.xiaowu_item_info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 80px;
+}
+
+.xiaowu_item_title {
+  font-size: 13px;
+  color: #333;
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.xiaowu_item_sku {
+  background: #f5f5f5;
+  color: #999;
+  font-size: 11px;
+  padding: 2px 5px;
+  border-radius: 4px;
+  width: fit-content;
+  margin-top: 5px;
+}
+
+.xiaowu_item_bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.xiaowu_item_price {
+  color: #ff5000;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+
+.xiaowu_stepper {
+  display: flex;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.xiaowu_stepper button {
+  width: 24px;
+  height: 24px;
+  background: #fff;
+  border: none;
+  font-size: 14px;
+  color: #666;
+}
+
+.xiaowu_stepper input {
+  width: 32px;
+  text-align: center;
+  border: none;
+  border-left: 1px solid #ddd;
+  border-right: 1px solid #ddd;
+  font-size: 12px;
+}
+
+
+.xiaowu_cart_footer {
+  position: fixed;
+  bottom: 55px;
+
+  width: 100%;
+  height: 50px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  border-top: 1px solid #eee;
+  z-index: 99;
+}
+
+.xiaowu_cart_footer .check_area {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  color: #666;
+  margin-right: auto;
+}
+
+.xiaowu_cart_footer .total_area {
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+.xiaowu_cart_footer .total_area .price {
+  color: #ff5000;
+  font-weight: bold;
+}
+
+.xiaowu_btn_submit {
+  background: linear-gradient(to right, #ff9000, #ff5000);
+  color: white;
+  border: none;
+  height: 36px;
+  padding: 0 20px;
+  border-radius: 18px;
+  font-size: 14px;
+}
+
+.xiaowu_profile_header {
+  background: linear-gradient(to right, #ff9000, #ff5000);
+  height: 160px;
+  padding: 30px 20px;
+  color: white;
+}
+
+.xiaowu_profile_top {
+  display: flex;
+  align-items: center;
+}
+
+.xiaowu_avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  margin-right: 15px;
+  background: #eee;
+}
+
+.xiaowu_avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.xiaowu_nickname h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.xiaowu_badge {
+  background: rgba(0, 0, 0, 0.1);
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.xiaowu_settings_icon {
+  margin-left: auto;
+  font-size: 20px;
+}
+
+.xiaowu_order_card {
+  background: #fff;
+  margin: -40px 10px 10px;
+  border-radius: 12px;
+  padding: 15px;
+  position: relative;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
+}
+
+.xiaowu_card_title {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.xiaowu_more {
+  font-weight: normal;
+  color: #999;
+  font-size: 12px;
+}
+
+.xiaowu_order_grid {
+  display: flex;
+  justify-content: space-between;
+}
+
+.xiaowu_order_item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+  color: #666;
+}
+
+.xiaowu_order_icon {
+  font-size: 22px;
+  margin-bottom: 5px;
+  color: #ff5000;
+}
+
+.xiaowu_menu_list {
+  background: #fff;
+  margin: 10px;
+  border-radius: 12px;
+  padding: 0 15px;
+}
+
+.xiaowu_menu_item {
+  display: flex;
+  align-items: center;
+  height: 50px;
+  border-bottom: 1px solid #f5f5f5;
+  font-size: 14px;
+  color: #333;
+}
+
+.xiaowu_menu_item:last-child {
+  border-bottom: none;
+}
+
+.xiaowu_menu_item .icon {
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.xiaowu_menu_item .text {
+  flex: 1;
+}
+
+.xiaowu_menu_item .arrow {
+  color: #ccc;
+}
+
+.xiaowu_msg_header {
+  background: linear-gradient(to right, #ff9000, #ff5000);
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  position: sticky;
+  top: 0;
+  z-index: 99;
+}
+
+.xiaowu_msg_top {
+  display: flex;
+  background: #fff;
+  padding: 15px 0;
+  margin-bottom: 10px;
+}
+
+.xiaowu_msg_top .top_item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+  color: #333;
+}
+
+.xiaowu_msg_top .icon_box {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.xiaowu_msg_container {
+  background: #fff;
+  padding-bottom: 60px;
+}
+
+.xiaowu_msg_row {
+  display: flex;
+  padding: 15px;
+  border-bottom: 1px solid #f5f5f5;
+  position: relative;
+}
+
+.xiaowu_msg_avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  margin-right: 12px;
+  border: 1px solid #eee;
+}
+
+.xiaowu_msg_content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.msg_title_row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.msg_name {
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+}
+
+.msg_time {
+  font-size: 12px;
+  color: #999;
+}
+
+.msg_desc {
+  font-size: 13px;
+  color: #888;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  width: 260px;
+}
+
+.msg_badge {
+  position: absolute;
+  left: 55px;
+  top: 10px;
+  background: #ff5000;
+  color: white;
+  font-size: 10px;
+  padding: 0 5px;
+  height: 16px;
+  line-height: 16px;
+  border-radius: 8px;
+  border: 1px solid #fff;
+}
+
+
+.xiaowu_login_nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  font-size: 16px;
+  color: #333;
+}
+
+.xiaowu_login_container {
+  padding: 40px 30px;
+}
+
+.xiaowu_login_logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.xiaowu_login_logo .logo_icon {
+  width: 80px;
+  height: 80px;
+  background: #ff5000;
+  border-radius: 15px;
+  color: white;
+  font-size: 50px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.input_group {
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.input_group input {
+  width: 100%;
+  border: none;
+  height: 40px;
+  font-size: 16px;
+  outline: none;
+}
+
+.xiaowu_login_links {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.xiaowu_btn_login {
+  width: 100%;
+  height: 45px;
+  background: linear-gradient(to right, #ff9000, #ff5000);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 10px rgba(255, 80, 0, 0.3);
+}
+
+.xiaowu_btn_register {
+  width: 100%;
+  height: 45px;
+  background: #fff;
+  color: #ff5000;
+  border: 1px solid #ff5000;
+  border-radius: 25px;
+  font-size: 16px;
+}
+
+.xiaowu_login_footer {
+  position: fixed;
+  bottom: 30px;
+  width: 100%;
+  text-align: center;
+  left: 0;
+}
+
+.xiaowu_login_footer .terms {
+  font-size: 12px;
+  color: #999;
+}
+
+.xiaowu_login_footer span {
+  color: #333;
+}
+
+:root {
+  --tb-orange: #ff5000;
+  --tb-red: #ff0036;
+  --bg-gray: #f4f4f4;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-gray);
+  font-family: sans-serif;
+  padding-bottom: 60px;
+}
+
+a {
+  text-decoration: none;
+  color: #333;
+}
+
+ul,
+li {
+  list-style: none;
+}
+
+img {
+  display: block;
+}
+
+/* 底部导航栏 - 5个图标版 */
+#xiaowu_footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 55px;
+  background: #fff;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 10px;
+  z-index: 999;
+}
+
+.xiaowu_tab_item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #666;
+  flex: 1;
+}
+
+.xiaowu_tab_item .icon {
+  font-size: 20px;
+  margin-bottom: 2px;
+}
+
+.xiaowu_tab_item.active {
+  color: var(--tb-orange);
+}
+
+/* 消息角标 */
+.xiaowu_badge_num {
+  position: absolute;
+  top: -2px;
+  right: -8px;
+  background: var(--tb-orange);
+  color: #fff;
+  border-radius: 10px;
+  padding: 0 4px;
+  font-size: 8px;
+  border: 1px solid #fff;
+}
+
+.xiaowu_tab_item {
+  position: relative;
+}
+
+/* 通用按钮 */
+.btn-orange {
+  background: linear-gradient(90deg, #ff9000, #ff5000);
+  color: #fff;
+}
+
+.btn-red {
+  background: linear-gradient(90deg, #ff5000, #ff0036);
+  color: #fff;
+}
